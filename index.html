@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anthony Vitalei D'Ermes Game Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation bar -->
+<nav>
+    <div class="left">
+        <a href="index.html">Home Menu</a>
+    </div>
+
+    <div class="right">
+
+        <a href="gamepage.html" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-gamepad"></i>
+            <span>Game</span>
+        </a>
+
+        <a href="about.html">
+            <i class="fa-solid fa-user"></i>
+            <span>About Me</span>
+        </a>
+
+        <!-- My Projects -->
+        <a href="projects.html">
+            <i class="fa-solid fa-folder-open"></i>
+            <span>My Projects</span>
+        </a>
+
+        <!-- My Skills -->
+        <a href="skills.html">
+            <i class="fa-solid fa-code"></i>
+            <span>My Skills</span>
+        </a>
+
+        <span id="clock">00:00:00</span>
+
+        <button id="themeToggle" type="button">
+            <i id="themeIcon" class="fa-solid fa-sun"></i>
+            <span id="themeText">Light Mode</span>
+        </button>
+
+    </div>
+</nav>
+
+
+    <main>
+
+        <!-- Introduction Hero section -->
+        <section id="#index" class="hero-section">
+            <div class="hero-text">
+                <p class="small-heading">VIDEO GAME DEVELOPMENT STUDENT</p>
+                <h1>Hey, I'm <span>Anthony.</span></h1>
+
+                <p>
+                    I'm a student at LaSalle College in the video game development program.
+                    I'm interested in game and level design, player behavior, and the ideas
+                    behind what makes games enjoyable.
+                </p>
+
+                <p>
+                    I've created several game projects while developing my skills in
+                    programming and game development. I've been interested in designing
+                    games since I was a kid, and that interest has only grown over time.
+                </p>
+
+                <div class="hero-buttons">
+                    <a class="button button-light" href="#projects">View my projects</a>
+                    <a class="button button-outline" href="#contact">Contact me</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="Images/AnthonyPicture.webp" alt="Portrait of Anthony">
+            </div>
+        </section>
+
+        <!-- Projects section -->
+        <section id="projects" class="section">
+            <div class="section-heading">
+                <p class="small-heading">WHAT I'VE WORKED ON</p>
+                <h2>My Projects</h2>
+                <p>Some of the games and projects I've worked on during my studies.</p>
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="images/Sentinems.webp" alt="Screenshot of my game">
+                    </div>
+                    <div class="project-info">
+                        <h3>Sentiments</h3>
+                        <p>Sentiment is a psychological horror game that delves with themes of a dysfunctional family. You play as a little boy trying to take control of a situation that is beyond him. In this game I worked on all the music and game and level design</p>
+                        <p class="project-tools">Unreal Engine · C++</p>
+                        <a href="https://marceltaveau.itch.io/sentiment">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="images/IVENDETTA.webp" alt="Screenshot of my game">
+                    </div>
+                    <div class="project-info">
+                        <h3>IVendetta</h3>
+                        <p>In this Doom-Like Arena Shooter you play as nightshade, you must destroy all the servers around the data center and infect the database with colourful mayhem. In this game i worked on blueprint coding and level design as well as UI.</p>
+                        <p class="project-tools">Unreal Engine · Blueprints</p>
+                        <a href="https://time-moth.itch.io/ivendetta">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="images/ICARUS.webp" alt="Screenshot of my game">
+                    </div>
+                    <div class="project-info">
+                        <h3>Icarus:Crispy Feathers</h3>
+                        <p>In these Open designed levels, unlock new abilities to help Icarus find his feathers! In this game i worked on the audio, game and level desing, coding, and UI.</p>
+                        <p class="project-tools">C# · C++</p>
+                        <a href="https://romisalemon.itch.io/icarus-crispy-feathers">View project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Skills section -->
+        <section id="skills" class="section">
+            <div class="section-heading">
+                <p class="small-heading">TOOLS AND TECHNOLOGIES</p>
+                <h2>Skills</h2>
+                <p>Languages and tools I've worked with during my studies.</p>
+            </div>
+
+            <div class="skill-list">
+                <div class="skill"><i class="fa-brands fa-html5"></i><span>HTML</span></div>
+                <div class="skill"><i class="fa-brands fa-css3-alt"></i><span>CSS</span></div>
+                <div class="skill"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+                <div class="skill"><i class="fa-solid fa-code"></i><span>C#</span></div>
+                <div class="skill"><i class="fa-solid fa-code"></i><span>C++</span></div>
+                <div class="skill"><i class="fa-solid fa-cubes"></i><span>Unreal Engine</span></div>
+                <div class="skill"><i class="fa-solid fa-diagram-project"></i><span>Blueprints</span></div>
+            </div>
+        </section>
+
+        <!-- Education section -->
+        <section id="education" class="section">
+            <div class="section-heading">
+                <p class="small-heading">MY BACKGROUND</p>
+                <h2>Education</h2>
+            </div>
+
+            <div class="education-card">
+                <div class="education-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div>
+                    <h3>LaSalle College</h3>
+                    <p class="education-program">Video Game Development</p>
+                    <p>
+                        After graduating from Lester B. Pearson High School in 2023,
+                        I enrolled at LaSalle College in the video game development program.
+                        My studies have helped me build experience in programming,
+                        game design, and creating video game projects.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <section id="contact" class="section contact-section">
+            <div class="section-heading">
+                <p class="small-heading">LET'S CONNECT</p>
+                <h2>Contact</h2>
+                <p>Want to get in touch or see more of my work? Find me here.</p>
+            </div>
+
+            <div class="contact-links">
+                <a href="mailto:vitaleidermesanthony@gmail.com">
+                    <i class="fa-solid fa-envelope"></i> Email
+                </a>
+                <a href="https://github.com/AnthonyVitaleiDermes?tab=repositories" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="https://antique7.itch.io/" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-gamepad"></i> itch.io
+                </a>
+                <a href="https://www.linkedin.com/in/anthonyvitaleidermes/" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- CLOCK AND THEME JAVASCRIPT -->
+    <script>
+
+        // LIVE CLOCK
+
+        function updateClock() {
+            let now = new Date();
+
+            let time = now.toLocaleTimeString();
+
+            document.getElementById("clock").textContent = time;
+        }
+
+        updateClock();
+
+        setInterval(updateClock, 1000);
+
+
+        // LIGHT / DARK MODE
+
+        let themeButton = document.getElementById("themeToggle");
+        let themeIcon = document.getElementById("themeIcon");
+        let themeText = document.getElementById("themeText");
+
+        // Load saved theme
+        let savedTheme = localStorage.getItem("theme");
+
+        if (savedTheme === "light") {
+            document.body.classList.add("light-mode");
+            themeIcon.className = "fa-solid fa-moon";
+            themeText.textContent = "Dark Mode";
+        }
+
+        // Switch themes when button is clicked
+        themeButton.addEventListener("click", function() {
+
+            document.body.classList.toggle("light-mode");
+
+            if (document.body.classList.contains("light-mode")) {
+
+                localStorage.setItem("theme", "light");
+
+                themeIcon.className = "fa-solid fa-moon";
+                themeText.textContent = "Dark Mode";
+
+            } else {
+
+                localStorage.setItem("theme", "dark");
+
+                themeIcon.className = "fa-solid fa-sun";
+                themeText.textContent = "Light Mode";
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

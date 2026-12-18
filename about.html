@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Anthony Vitalei D'Ermes - Game Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation bar -->
+    
+<nav>
+    <div class="left">
+        <a href="index.html">Home Menu</a>
+    </div>
+
+    <div class="right">
+
+        <a href="https://github.com/AnthonyVitaleiDermes?tab=repositories" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-github"></i>
+            <span>GitHub</span>
+        </a>
+
+        <a href="https://antique7.itch.io/" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-gamepad"></i>
+            <span>itch.io</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/anthonyvitaleidermes/" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-linkedin"></i>
+            <span>LinkedIn</span>
+        </a>
+
+        <a href="mailto:vitaleidermesanthony@gmail.com">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Email</span>
+        </a>
+
+        <a href="about.html">
+            <i class="fa-solid fa-user"></i>
+            <span>About Me</span>
+        </a>
+
+        <!-- My Projects -->
+        <a href="projects.html">
+            <i class="fa-solid fa-folder-open"></i>
+            <span>My Projects</span>
+        </a>
+
+        <!-- My Skills -->
+        <a href="skills.html">
+            <i class="fa-solid fa-code"></i>
+            <span>My Skills</span>
+        </a>
+
+        <span id="clock">00:00:00</span>
+
+        <button id="themeToggle" type="button">
+            <i id="themeIcon" class="fa-solid fa-sun"></i>
+            <span id="themeText">Light Mode</span>
+        </button>
+
+    </div>
+</nav>
+
+
+
+    <main>
+
+        <!-- About Me Section -->
+        <section id="home" class="hero-section">
+
+            <div class="hero-text">
+
+                <h1>Who am I?</h1>
+
+                <p>
+                    As said before, I'm a video game development student.
+                    My hobbies are playing competitive games, making music,
+                    game design and going out with friends.
+                </p>
+
+                <p>
+                    As soon as I graduated high school, I applied to
+                    College Lasalle to learn the ins and outs of video
+                    game development. The only background I have in
+                    coding was super basic HTML and Scratch when I was younger.
+                </p>
+
+                <h1>Career Goals</h1>
+
+                <p>
+                    I want to become a game designer. It has always been
+                    my dream and coming up with new ideas for things has
+                    stayed a passion of mine forever. I love creating.
+                    In relation to this, I would love to develop my
+                    programming skills.
+                </p>
+
+                <p>
+                    As for my future, while I don't know a lot about it
+                    yet, I just hope to stay the person I am and have
+                    video games be a big part of that future.
+                </p>
+
+            </div>
+
+            <!-- Profile Image -->
+            <div class="hero-image">
+
+                <img
+                    src="Images/AnthonyPicture.webp"
+                    alt="Portrait of Anthony"
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+
+            <div class="section-heading">
+
+                <p class="small-heading">LET'S CONNECT</p>
+
+                <h2>Contact</h2>
+
+                <p>
+                    Want to get in touch or see more of my work?
+                    Find me here.
+                </p>
+
+            </div>
+
+            <div class="contact-links">
+
+                <a href="mailto:vitaleidermesanthony@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+                    Email
+                </a>
+
+                <a href="https://github.com/AnthonyVitaleiDermes?tab=repositories" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i>
+                    GitHub
+                </a>
+
+                <a href="https://antique7.itch.io/" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-gamepad"></i>
+                    itch.io
+                </a>
+
+                <a href="https://www.linkedin.com/in/anthonyvitaleidermes/" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-linkedin"></i>
+                    LinkedIn
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- CLOCK AND THEME JAVASCRIPT -->
+    <script>
+
+        // LIVE CLOCK
+
+        function updateClock() {
+
+            let now = new Date();
+
+            let time = now.toLocaleTimeString();
+
+            document.getElementById("clock").textContent = time;
+
+        }
+
+        updateClock();
+
+        setInterval(updateClock, 1000);
+
+
+        // LIGHT / DARK MODE
+
+        let themeButton = document.getElementById("themeToggle");
+        let themeIcon = document.getElementById("themeIcon");
+        let themeText = document.getElementById("themeText");
+
+        // Load saved theme
+
+        let savedTheme = localStorage.getItem("theme");
+
+        if (savedTheme === "light") {
+
+            document.body.classList.add("light-mode");
+
+            themeIcon.className = "fa-solid fa-moon";
+
+            themeText.textContent = "Dark Mode";
+
+        }
+
+
+        // Switch themes when button is clicked
+
+        themeButton.addEventListener("click", function() {
+
+            document.body.classList.toggle("light-mode");
+
+            if (document.body.classList.contains("light-mode")) {
+
+                localStorage.setItem("theme", "light");
+
+                themeIcon.className = "fa-solid fa-moon";
+
+                themeText.textContent = "Dark Mode";
+
+            } else {
+
+                localStorage.setItem("theme", "dark");
+
+                themeIcon.className = "fa-solid fa-sun";
+
+                themeText.textContent = "Light Mode";
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

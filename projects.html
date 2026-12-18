@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Anthony Vitalei D'Ermes Game Developer Portfolio</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation bar -->
+    <nav>
+        <div class="left">
+            <a href="index.html">Home Menu</a>
+        </div>
+
+        <div class="right">
+
+            <a href="https://github.com/AnthonyVitaleiDermes?tab=repositories" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github"></i>
+                <span>GitHub</span>
+            </a>
+
+            <a href="https://antique7.itch.io/" target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-gamepad"></i>
+                <span>itch.io</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/anthonyvitaleidermes/" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-linkedin"></i>
+                <span>LinkedIn</span>
+            </a>
+
+            <a href="mailto:vitaleidermesanthony@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Email</span>
+            </a>
+
+            <!-- About Me -->
+            <a href="about.html">
+                <i class="fa-solid fa-user"></i>
+                <span>About Me</span>
+            </a>
+
+            <!-- My Projects -->
+            <a href="projects.html">
+                <i class="fa-solid fa-folder-open"></i>
+                <span>My Projects</span>
+            </a>
+
+            <!-- My Skills -->
+            <a href="skills.html">
+                <i class="fa-solid fa-code"></i>
+                <span>My Skills</span>
+            </a>
+
+            <!-- Clock -->
+            <span id="clock">00:00:00</span>
+
+            <!-- Theme button -->
+            <button id="themeToggle" type="button">
+                <i id="themeIcon" class="fa-solid fa-sun"></i>
+                <span id="themeText">Light Mode</span>
+            </button>
+
+        </div>
+    </nav>
+
+    <!-- Projects Section -->
+    <section id="projects">
+
+        <div class="project-grid">
+
+            <!-- Project 1 -->
+            <article class="project-card">
+
+                <div class="project-image">
+                    <img src="images/Sentinems.webp" alt="Screenshot of Sentiments">
+                </div>
+
+                <div class="project-info">
+                    <h3>Sentiments</h3>
+
+                    <p>
+                        Sentiment is a psychological horror game that delves with themes of a dysfunctional family.
+                        You play as a little boy trying to take control of a situation that is beyond him.
+                        In this game I worked on all the music and game and level design.
+                    </p>
+
+                    <p class="project-tools">Unreal Engine · C++</p>
+
+                    <a href="https://marceltaveau.itch.io/sentiment">
+                        View project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card">
+
+                <div class="project-image">
+                    <img src="images/IVENDETTA.webp" alt="Screenshot of IVendetta">
+                </div>
+
+                <div class="project-info">
+                    <h3>IVendetta</h3>
+
+                    <p>
+                        In this Doom-Like Arena Shooter you play as Nightshade.
+                        You must destroy all the servers around the data center and infect the database with colourful mayhem.
+                        In this game I worked on blueprint coding and level design as well as UI.
+                    </p>
+
+                    <p class="project-tools">Unreal Engine · Blueprints</p>
+
+                    <a href="https://time-moth.itch.io/ivendetta">
+                        View project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card">
+
+                <div class="project-image">
+                    <img src="images/ICARUS.webp" alt="Screenshot of Icarus: Crispy Feathers">
+                </div>
+
+                <div class="project-info">
+                    <h3>Icarus: Crispy Feathers</h3>
+
+                    <p>
+                        In these open-designed levels, unlock new abilities to help Icarus find his feathers!
+                        In this game I worked on the audio, game and level design, coding, and UI.
+                    </p>
+
+                    <p class="project-tools">C# · C++</p>
+
+                    <a href="https://romisalemon.itch.io/icarus-crispy-feathers">
+                        View project <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reaction Time Test - Anthony Vitalei D'Ermes</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="left">
+            <a href="index.html">Home Menu</a>
+        </div>
+
+        <div class="right">
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i> Home
+            </a>
+
+            <a href="about.html">
+                <i class="fa-solid fa-user"></i> About Me
+            </a>
+
+            <a href="projects.html">
+                <i class="fa-solid fa-gamepad"></i> Projects
+            </a>
+
+            <a href="skills.html">
+                <i class="fa-solid fa-code"></i> Skills
+            </a>
+        </div>
+    </nav>
+
+    <main class="reaction-page">
+
+        <section class="reaction-container">
+
+            <p class="game-category">MINI GAME / 001</p>
+
+            <h1>Reaction Time Test</h1>
+
+            <p class="reaction-description">
+                Test your reflexes. Wait for green, then click as fast as you can.
+            </p>
+
+            <div class="reaction-box" id="reactionBox">
+
+                <h2 id="reactionMessage">Ready?</h2>
+
+                <p id="reactionSubtext">
+                    Press the button below to start.
+                </p>
+
+            </div>
+
+            <button id="reactionButton" class="reaction-button">
+                Start Test
+            </button>
+
+            <div class="reaction-stats">
+
+                <div class="stat-card">
+                    <p>YOUR TIME</p>
+                    <h2 id="reactionResult">-- ms</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>BEST TIME</p>
+                    <h2 id="reactionBest">-- ms</h2>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="game.js" defer></script>
+
+</body>
+</html>
