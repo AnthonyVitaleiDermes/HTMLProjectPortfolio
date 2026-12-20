@@ -16,17 +16,43 @@
 
     <!-- Navigation -->
     <nav>
-        <div class="left">
-            <a href="index.html">Home Menu</a>
-        </div>
+    <div class="left">
+        <a href="index.html">Home Menu</a>
+    </div>
 
-        <div class="right">
-            <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
-            <a href="about.html"><i class="fa-solid fa-user"></i> About Me</a>
-            <a href="projects.html"><i class="fa-solid fa-folder-open"></i> My Projects</a>
-            <a href="skills.html"><i class="fa-solid fa-code"></i> My Skills</a>
-        </div>
-    </nav>
+    <div class="right">
+
+        <a href="gamepage.html" target="_blank" rel="noopener noreferrer">
+            <i class="fa-solid fa-gamepad"></i>
+            <span>Game</span>
+        </a>
+
+        <a href="about.html">
+            <i class="fa-solid fa-user"></i>
+            <span>About Me</span>
+        </a>
+
+        <!-- My Projects -->
+        <a href="projects.html">
+            <i class="fa-solid fa-folder-open"></i>
+            <span>My Projects</span>
+        </a>
+
+        <!-- My Skills -->
+        <a href="skills.html">
+            <i class="fa-solid fa-code"></i>
+            <span>My Skills</span>
+        </a>
+
+        <span id="clock">00:00:00</span>
+
+        <button id="themeToggle" type="button">
+            <i id="themeIcon" class="fa-solid fa-sun"></i>
+            <span id="themeText">Light Mode</span>
+        </button>
+
+    </div>
+</nav>
 
     <!-- Skills Section -->
     <section id="skills">
